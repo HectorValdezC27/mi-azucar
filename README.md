@@ -12,4 +12,4 @@ dirección https. Publicarla no sube registros: solo el programa.
 - `app.js`: pantallas y botones
 - `sw.js`: uso sin internet (subir VERSION al publicar cambios)
 - `manifest.webmanifest`: nombre e icono al instalar
-fuentes/                  Atkinson Hyperlegible, licencia incluida
+- `fuentes`: Atkinson Hyperlegible, licencia incluida
